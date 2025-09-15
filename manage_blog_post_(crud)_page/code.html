@@ -1,0 +1,125 @@
+<html><head>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Manrope%3Awght%40400%3B500%3B700%3B800&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<meta charset="utf-8"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #196eb3;
+      }
+      .rich-text-editor-toolbar button {
+        @apply p-2 rounded-md hover:bg-gray-200;
+      }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800" style='font-family: Manrope, "Noto Sans", sans-serif;'>
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-[#f8fafb] group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#e8eef3] px-10 py-3">
+<div class="flex items-center gap-4 text-[#0e151b]">
+<div class="size-8 text-[var(--primary-color)]">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-[#0e151b] text-xl font-bold leading-tight tracking-[-0.015em]">Grupo Technar</h2>
+</div>
+<nav class="flex items-center gap-6 text-sm font-medium text-gray-600">
+<a class="hover:text-[var(--primary-color)] transition-colors" href="#">Home</a>
+<a class="hover:text-[var(--primary-color)] transition-colors" href="#">Services</a>
+<a class="hover:text-[var(--primary-color)] transition-colors" href="#">Industries</a>
+<a class="text-[var(--primary-color)] font-semibold" href="#">Blog</a>
+<a class="hover:text-[var(--primary-color)] transition-colors" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center rounded-full h-10 w-10 bg-gray-100 text-gray-600 hover:bg-gray-200 transition-colors">
+<span class="material-symbols-outlined text-2xl">
+                notifications
+                </span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-gray-200" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDDYmLTfcc2HF9fpIqr19KkLei_Nf-B-zXO17jpuequIH3FedWem8nIf7LbRbQmmr5Awn7M4w3fotAjzWp8vXxOdq9C1T_fRpWRNhstN9-VSZ69gICP8dq-q0cWfY8IXEPpVawrWVeySCQSsXbfyhARZL_i-Pn37HvE9nUlVLgq27OC5cqRsb0-KW9eXT6o-EJh5fxqzNce1X7F9vf5tILIW78cJ6mg8pIZdphmqs79HYpailv5F1x60V4t6DzWeGor7O5C88wRKD8");'></div>
+</div>
+</header>
+<main class="flex-1 px-8 lg:px-16 py-12">
+<div class="mx-auto max-w-4xl">
+<div class="mb-8">
+<h1 class="text-3xl font-bold text-gray-900">Manage Blog Post</h1>
+<p class="text-gray-500 mt-1">Create, edit, or delete a blog post.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="md:col-span-2 space-y-6">
+<div class="bg-white p-6 rounded-lg border border-gray-200">
+<label class="block text-sm font-medium text-gray-700 mb-1" for="article-title">Article Title</label>
+<input class="form-input block w-full rounded-md border-gray-300 shadow-sm focus:border-[var(--primary-color)] focus:ring-[var(--primary-color)] sm:text-sm h-12 px-4" id="article-title" placeholder="e.g., The Future of Intelligent Automation"/>
+</div>
+<div class="bg-white p-6 rounded-lg border border-gray-200">
+<label class="block text-sm font-medium text-gray-700 mb-2" for="content">Content</label>
+<div class="rounded-md border border-gray-300">
+<div class="rich-text-editor-toolbar flex items-center gap-2 p-2 border-b border-gray-300 bg-gray-50 rounded-t-md">
+<button><span class="material-symbols-outlined text-xl">format_bold</span></button>
+<button><span class="material-symbols-outlined text-xl">format_italic</span></button>
+<button><span class="material-symbols-outlined text-xl">format_underlined</span></button>
+<button><span class="material-symbols-outlined text-xl">format_list_bulleted</span></button>
+<button><span class="material-symbols-outlined text-xl">format_list_numbered</span></button>
+<button><span class="material-symbols-outlined text-xl">link</span></button>
+<button><span class="material-symbols-outlined text-xl">image</span></button>
+</div>
+<textarea class="form-textarea block w-full min-h-[300px] resize-y rounded-b-md border-0 focus:ring-0 sm:text-sm p-4" id="content" placeholder="Write your article content here..."></textarea>
+</div>
+</div>
+</div>
+<div class="space-y-6">
+<div class="bg-white p-6 rounded-lg border border-gray-200 space-y-4">
+<h3 class="text-lg font-semibold text-gray-900 border-b pb-3 mb-4">Post Settings</h3>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-1" for="author">Author</label>
+<input class="form-input block w-full rounded-md border-gray-300 shadow-sm focus:border-[var(--primary-color)] focus:ring-[var(--primary-color)] sm:text-sm h-11 px-3" id="author" value="Admin"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-1" for="publication-date">Publication Date</label>
+<input class="form-input block w-full rounded-md border-gray-300 shadow-sm focus:border-[var(--primary-color)] focus:ring-[var(--primary-color)] sm:text-sm h-11 px-3" id="publication-date" type="date" value="2024-10-26"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-1" for="tags">Tags / Categories</label>
+<input class="form-input block w-full rounded-md border-gray-300 shadow-sm focus:border-[var(--primary-color)] focus:ring-[var(--primary-color)] sm:text-sm h-11 px-3" id="tags" placeholder="Add tags, comma separated"/>
+</div>
+</div>
+<div class="bg-white p-6 rounded-lg border border-gray-200">
+<label class="block text-sm font-medium text-gray-700 mb-2" for="featured-image">Featured Image</label>
+<div class="mt-1 flex justify-center px-6 pt-5 pb-6 border-2 border-gray-300 border-dashed rounded-md">
+<div class="space-y-1 text-center">
+<span class="material-symbols-outlined text-4xl text-gray-400">upload_file</span>
+<div class="flex text-sm text-gray-600">
+<label class="relative cursor-pointer bg-white rounded-md font-medium text-[var(--primary-color)] hover:text-blue-700 focus-within:outline-none focus-within:ring-2 focus-within:ring-offset-2 focus-within:ring-[var(--primary-color)]" for="featured-image-upload">
+<span>Upload a file</span>
+<input class="sr-only" id="featured-image-upload" name="featured-image-upload" type="file"/>
+</label>
+<p class="pl-1">or drag and drop</p>
+</div>
+<p class="text-xs text-gray-500">PNG, JPG, GIF up to 10MB</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col space-y-3 pt-4">
+<button class="w-full text-white bg-[var(--primary-color)] hover:bg-blue-800 font-bold py-3 px-4 rounded-md transition-colors text-sm">
+                    Publish
+                  </button>
+<button class="w-full text-gray-700 bg-gray-200 hover:bg-gray-300 font-bold py-3 px-4 rounded-md transition-colors text-sm">
+                    Save Draft
+                  </button>
+<button class="w-full text-red-600 hover:bg-red-50 font-bold py-3 px-4 rounded-md transition-colors text-sm flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-xl">delete</span>
+                    Delete Post
+                  </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>
